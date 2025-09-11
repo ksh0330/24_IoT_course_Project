@@ -1,0 +1,14 @@
+# Arduino IDE temporary files
+*.o
+*.a
+*.d
+*.eep
+*.elf
+*.hex
+*.lst
+*.map
+*.sym
+*.lss
+
+# Build folder
+build/
